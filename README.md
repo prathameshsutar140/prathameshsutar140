@@ -6,7 +6,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Prathamesh+%F0%9F%91%8B;Diploma+Computer+Technology+Student;Building+AI-powered+apps+and+developer+tools;Exploring+web%2C+3D+and+software+engineering;Learn.+Build.+Improve.+Repeat.+%E2%9C%A8" />
 
-<br/><br/>
+<br/>
 
 <a href="https://github.com/prathameshsutar140"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" /></a>
 <a href="https://www.linkedin.com/in/prathamesh-sutar-"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" /></a>
